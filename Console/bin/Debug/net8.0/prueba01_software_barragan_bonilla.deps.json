@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "prueba01_software_barragan_bonilla/1.0.0": {
+        "runtime": {
+          "prueba01_software_barragan_bonilla.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "prueba01_software_barragan_bonilla/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
